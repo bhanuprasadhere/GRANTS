@@ -1,0 +1,6 @@
+_id,grantId,grantTitle,fundingOrganization,fundingAmt,applicationDeadLine,eliibilityCriteria,geographicCoverage,focusArea,grantType
+6977437a8d0ae4f0fe14a5c5,GRT-005,Climate Resilience Community Grant,Earth Resilience Fund,300000,2026-07-01,Local governments and non-profits implementing climate adaptation projects,Latin America,Climate Change,Infrastructure Support
+6977437a8d0ae4f0fe14a5c4,GRT-004,Women Entrepreneurship Support Grant,EmpowerHer Initiative,100000,2026-05-10,Women-owned small businesses operating for at least one year,Africa,Economic Development,Capacity Building
+6977437a8d0ae4f0fe14a5c1,GRT-001,Community Health Improvement Grant,Global Health Foundation,250000,2026-03-31,Non-profit organizations with 501(c)(3) status focused on community health initiatives,United States,Public Health,Project-Based
+6977437a8d0ae4f0fe14a5c2,GRT-002,Renewable Energy Innovation Fund,Green Future Alliance,500000,2026-06-15,Startups and research institutions working on renewable energy technologies,Global,Clean Energy,Research & Development
+6977437a8d0ae4f0fe14a5c3,GRT-003,Education Access for All Grant,Bright Minds Trust,150000,2026-04-20,NGOs supporting primary and secondary education for underprivileged communities,Asia-Pacific,Education,Program Support
