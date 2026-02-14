@@ -1,0 +1,89 @@
+{
+    "id": "ORG-001",
+    "name": "Horizon Impact Group",
+    "legalName": "Horizon Impact Group Inc.",
+    "type": "501(c)(3) Non-Profit",
+    "ein": "47-2198634",
+    "founded": "2018",
+    "mission": "Advancing equitable access to health, education, and climate resilience through community-driven programs and strategic partnerships worldwide.",
+    "address": {
+        "street": "1200 Grant Avenue, Suite 400",
+        "city": "Washington",
+        "state": "DC",
+        "zip": "20005",
+        "country": "United States"
+    },
+    "website": "https://horizonimpact.org",
+    "phone": "+1 (202) 555-0184",
+    "email": "info@horizonimpact.org",
+    "annualBudget": 4200000,
+    "employeeCount": 38,
+    "sectors": [
+        "Public Health",
+        "Education",
+        "Climate Change",
+        "Economic Development"
+    ],
+    "geographicReach": [
+        "United States",
+        "Asia-Pacific",
+        "Africa",
+        "Latin America"
+    ],
+    "complianceStatus": "Current",
+    "lastAuditDate": "2025-09-30",
+    "teamMembers": [
+        {
+            "name": "Sarah Chen",
+            "role": "Director of Grants",
+            "email": "s.chen@horizonimpact.org",
+            "avatar": "SC"
+        },
+        {
+            "name": "Michael Torres",
+            "role": "Senior Grant Writer",
+            "email": "m.torres@horizonimpact.org",
+            "avatar": "MT"
+        },
+        {
+            "name": "Priya Sharma",
+            "role": "Program Analyst",
+            "email": "p.sharma@horizonimpact.org",
+            "avatar": "PS"
+        },
+        {
+            "name": "Amara Obi",
+            "role": "Regional Coordinator — Africa",
+            "email": "a.obi@horizonimpact.org",
+            "avatar": "AO"
+        },
+        {
+            "name": "Carlos Mendez",
+            "role": "Regional Coordinator — LATAM",
+            "email": "c.mendez@horizonimpact.org",
+            "avatar": "CM"
+        },
+        {
+            "name": "Dr. Lisa Park",
+            "role": "Research Partnerships Lead",
+            "email": "l.park@horizonimpact.org",
+            "avatar": "LP"
+        },
+        {
+            "name": "Raj Patel",
+            "role": "Grant Writer",
+            "email": "r.patel@horizonimpact.org",
+            "avatar": "RP"
+        }
+    ],
+    "stats": {
+        "totalApplications": 47,
+        "approved": 18,
+        "rejected": 12,
+        "pending": 8,
+        "inProgress": 9,
+        "totalFundingReceived": 3850000,
+        "totalFundingRequested": 8200000,
+        "successRate": 60
+    }
+}
